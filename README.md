@@ -1,13 +1,10 @@
 ___
-> **A quick update regarding SPT 4.1:**
-> As some of you might have noticed, the Forge will be shutting down soon. You can find the Discord message explaining the reasons here: https://discord.com/channels/875684761291599922/875706629260197908/1533159965597110352
-> 
-> Due to this announcement, I have decided to put the SPT 4.1 update for this mod on hold for now. I apologize for the disappointment. My time for modding is quite limited as it is, and considering the uncertain future of the project right now, I think it makes the most sense to step back.
+> This build targets **SPT 4.1.5** (compatible with the 4.1.x line). It is not compatible with SPT 4.0.x.
 ___
 
 ___
 > **Speed up your sales!**  
-> A remarkably convenient quick-sell add-on lurks in the **Addon** tab, waiting patiently for you to notice it. If patience is not your strong suit, you may bend spacetime and simply click **[here](https://forge.sp-tarkov.com/addon/1/quick-sell)**.
+> A remarkably convenient quick-sell add-on lurks in the **Addon** tab, waiting patiently for you to notice it. If patience is not your strong suit, you may bend spacetime and simply click **[here](https://sp-mod.com/addon/1/quick-sell)**.
 ___
 
 ## Tabs {.tabset}
@@ -58,7 +55,7 @@ Just to be clear: Triggering this does **not** cause LiveFleaPrices itself to co
 #### Known compatibility
 
 - SPT-LiveFleaPrices ≥ v2.0.1 (DrakiaXYZ)  
-- UIFixes ≥ v5.0.5 (Tyfon)  
+- UIFixes ≥ v6.0.0 (Tyfon)  
 - ODT’s Item Info ≥ v2.0.2 (kobethuy)  
   - Note: ODT’s Item Info has Opinions™ about how color-coding should work. It may overwrite item-name color, but price colors remain intact.  
 - All Quests Checkmarks ≥ v1.3.1 (ZGFueDkx)  
@@ -87,8 +84,8 @@ Just to be clear: Triggering this does **not** cause LiveFleaPrices itself to co
 1. Extract the contents of the `.zip` or `.7z` straight into your SPT directory.  
 2. When you're done, you should see:
 ```
-- C:\yourSPTfolder\BepInEx\plugins\com.swiftxp.spt.showmethemoney\SwiftXP.SPT.ShowMeTheMoney.Client.dll
-- C:\yourSPTfolder\SPT\user\mods\com.swiftxp.spt.showmethemoney\SwiftXP.SPT.ShowMeTheMoney.Server.dll
+- C:\yourSPTfolder\BepInEx\plugins\SwiftXP.ShowMeTheMoney.dll
+- C:\yourSPTfolder\SPT_Runtime\user\mods\swiftxp-showmethemoney\SwiftXP.SPT.ShowMeTheMoney.Server.dll
 ```
 
 ##### If your client and server are separated like two star-crossed lovers:
@@ -98,12 +95,12 @@ Extract the **user** folder into the server.
 
 Client:
 ```
-- C:\yourSPTclient\BepInEx\plugins\com.swiftxp.spt.showmethemoney\SwiftXP.SPT.ShowMeTheMoney.Client.dll
+- C:\yourSPTclient\BepInEx\plugins\SwiftXP.ShowMeTheMoney.dll
 ```
 
 Server:
 ```
-- C:\yourSPTserver\SPT\user\mods\com.swiftxp.spt.showmethemoney\SwiftXP.SPT.ShowMeTheMoney.Server.dll
+- C:\yourSPTserver\SPT\user\mods\swiftxp-showmethemoney\SwiftXP.SPT.ShowMeTheMoney.Server.dll
 ```
 
 ### SPT 3.11.x Installation  
@@ -144,7 +141,7 @@ Server:
 ```
 
 ### FAQ  
-*(Last updated Feb 02, 2026 — SMTM v2.7.0)*
+*(Last updated Sep 10, 2026 — SMTM v3.0.2)*
 
 - **How do I install SMTM?**  
   - Extract the folders into your SPT directory. If that sounds too simple, consult the installation section(s).
